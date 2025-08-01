@@ -1,0 +1,139 @@
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0 auto;
+    min-height: 100vh;
+    max-width: 1000px;
+    padding: 0;
+    border-left: 10px solid #333;
+    border-right: 10px solid #333;
+    border-radius: 5px;
+    background-color: #333;
+}
+
+.box {
+    display: flex;
+    max-width: 1500px;
+    margin: 30px;
+    background-color: #333;
+    padding: 40px;
+    box-shadow: 0 0 10px rgb(255, 255, 255);
+    border-radius: 5px;
+    color: aliceblue;
+}
+
+.box1 {
+    display: flex;
+    max-width: 1000px;
+    margin: 30px;
+    background-color: #333;
+    padding: 40px;
+    box-shadow: 0 0 10px rgb(255, 255, 255);
+    border-radius: 5px;
+    color: aliceblue;
+}
+
+.a-box {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #333;
+    height: 50px;
+    font-size: large;
+    font-weight: bold;
+}
+
+a:hover {
+    background-color: rgb(7, 136, 221);
+}
+
+a {
+    display: inline;
+    text-decoration: none;
+    color: aliceblue;
+}
+.text-box p {
+    font-size: large;
+    font-weight: bold;
+}
+
+.img-f {
+    font-size: x-large;
+}
+
+img {
+    width: 250px;
+    height: 250px;
+}
+
+.box1, h1 {
+    font-size: x-large;
+}
+
+.sec-box {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 40px;
+}
+
+.block {
+    width: 350px;
+    text-align: center;
+    border: 5px solid #333;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #fff;
+}
+
+.block:hover {
+    transform: scale(1.03);
+    transition: transform 0.2s ease;
+}
+
+.block img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.block {
+    background-color: #333;
+    color: aliceblue;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .sec-box {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+.footer a {
+    color: #ddd;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.footer a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.f-box {
+    margin-top: 10px;
+}
+
+.f-social {
+    margin-top: 10px;
+}
